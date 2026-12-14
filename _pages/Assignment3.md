@@ -1,0 +1,37 @@
+---
+layout: single 
+title: "Assignment 3: The Great Dissection of Snoopy, Pochacco, and Miffy Parallels"
+permalink: /assignment3/ 
+---
+
+Sarah Farzaneh
+
+Professor David Wrisley
+
+IM-UH 1511 Introduction to Digital Humanities
+
+The Great Dissection of Snoopy, Pochacco, and Miffy Parallels
+
+Cartoon characters have been a great part of all our childhoods, especially the humorous, cute, and tiny cartoon animals. This distant viewing assignment demonstrates the different ways how white fur and black details on characters make them similar. 
+
+When I first began building the corpus, I tried using image downloader to get all my images, but I found that it did not get all the images of the characters I wanted and would get different images. For this reason, I ended up choosing all the images one by one myself from Pinterest so I chose every image accordingly. Then I ended up with a folder named “similar characters” with four different folders inside for Miffy, Snoopy, Pochacco, and I also added a folder inside called “snoopywithcharacters” where all the images inside were, as the name suggests, Snoopy with different characters. It was 137 images in total. 
+
+![folders](../assets/images/folders.png)
+
+In Orange Data Mining, I put the “similar characters” folder in, then when I clicked on image grid, I noticed that on the top left it grouped more minimalistic images with tiny figures floating in a blank background and black and white text followed with it like in the Miffy image (The image just says “Miffy”) with simple drawings. In the top right, all the images are on more warmer tones compared to other images in the grid. Also, one of the figures in the images in that group has a full shadow covering it while it’s out in the sun so it probably got grouped into the top right due to that. 
+
+Moving on, in the bottom left it is more simplistic (and similar to the top left) where the figures are drawn with just plain black lines and if the image had any color it would also be plainly colored clothes only. In the bottom right, the images there are more packed, or they feel all over the place. The backgrounds in some of the images have a lot of color and textures with the characters being the center of the image. 
+
+![orange](../assets/images/orange.png)
+
+I used SqueezeNet first, then moved to InceptionV3 to compare the results that I got. I used hierarchical clustering for both. With SqueezeNet, it grouped realistic and textured characters, so it was not focusing on how the characters are displayed. What mattered the most to it was central rounded silhouettes and saturated color blocks rather than if the image was photographic or illustrated. I found it unclear why a 3D plush photo, a pixel-art landscape, and flat character drawings would all end up in the same cluster, since they all belong to completely different kinds of art. I am assuming it is due to all of them having the same round bright red, pink, blue colors standing out in the middle. Or it could be because it is a smaller model so it does not focus on texture and it matters too little for it. 
+
+![sqe](../assets/images/sqe.png)
+![sqeh](../assets/images/sqeh.png)
+
+On the other hand, with InceptionV3, the clusters I looked at were much more consistent in style. It grouped Pochacco images that had the illustrated white dog with black floppy ears in the center of a plain bright background, and there was one Snoopy with character image but it makes visual sense for it to be added there since the image followed the same concept as all the Pochacco’s. It is also important to note that all the eyes of the characters in this cluster are literally just two black dots, so InceptionV3 focuses more on artstyle and background simplicity compared to SqueezeNet. 
+
+![incep](../assets/images/incep.png)
+![inceph](../assets/images/inceph.png)
+
+If the grouping was up to me, I would leave Snoopy and Pochacco as separate clusters rather than group them based on eye shape and background; even if it does make visual sense. These clusters also connect to Impett and Offert (2023), because while I am using these neural networks to analyze my chosen character’s parallels, I am also doing the reverse since I am looking at what these networks themselves “see” as they do not know who Miffy, Snoopy, and Pochacco are, they are only seeing the shapes, colors, and art styles. I find this intriguing as it portrays how a computer understands things we view as a norm to have some form of social knowledge on, it really highlights how nothing could compare to the complexity of a human brain and how we comprehend things, even from a very early age. 
