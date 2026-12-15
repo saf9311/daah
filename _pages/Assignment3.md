@@ -1,6 +1,6 @@
 ---
 layout: single 
-title: "Assignment 3: The Great Dissection of Snoopy, Pochacco, and Miffy Parallels"
+title: "Assignment 3: Visual AI and Culture: Snoopy, Pochacco, and Miffy"
 permalink: /assignment3/ 
 ---
 
@@ -14,7 +14,9 @@ The Great Dissection of Snoopy, Pochacco, and Miffy Parallels
 
 Cartoon characters have been a great part of all our childhoods, especially the humorous, cute, and tiny cartoon animals. This distant viewing assignment demonstrates the different ways how white fur and black details on characters make them similar. 
 
-When I first began building the corpus, I tried using image downloader to get all my images, but I found that it did not get all the images of the characters I wanted and would get different images. For this reason, I ended up choosing all the images one by one myself from Pinterest so I chose every image accordingly. Then I ended up with a folder named “similar characters” with four different folders inside for Miffy, Snoopy, Pochacco, and I also added a folder inside called “snoopywithcharacters” where all the images inside were, as the name suggests, Snoopy with different characters. It was 137 images in total. 
+When I first began building the corpus, I tried using image downloader to get all my images, but I found that it did not get all the images of the characters I wanted and would get different images instead. For this reason, I ended up choosing all the images one by one myself from Pinterest so I chose every image accordingly. I tried choosing images more than just drawings of a figure that would be always in the same style, I mixed actual pictures of a stuffed animal of the chosen characters, and made sure to mix in the many different outfits they are drawn in. Since Miffy, Snoopy, and Pochacco are all the type of cartoon animals people put everywhere (in albums, shows, comics, etc) it was not a difficult process to find unique pictures of them, especially since many fans draw them in their own artstyle. Then I ended up with a folder named “similar characters” with four different folders inside for Miffy, Snoopy, Pochacco, and I also added a folder inside called “snoopywithcharacters” where all the images inside were, as the name suggests, Snoopy with different characters. It was 137 images in total. 
+
+Additionally, I decided to name each of my folders by the names of each character (like Snoopy, Pochacco, Miffy) to see what level of accuracy the data analysis would get if the names of the characters were provided. I added a Snoopy with characters folder too to see how it would react if these similar images suddenly were in the same image. Initially, I was going to name each folder depending on the pose, outfit, and background that follows with each image of these characters, but then I decided to go for something less complicated to see how it would handle images that feel too simple and straightforward.
 
 ![folders](../assets/images/folders.png)
 
@@ -35,3 +37,4 @@ On the other hand, with InceptionV3, the clusters I looked at were much more con
 ![inceph](../assets/images/inceph.png)
 
 If the grouping was up to me, I would leave Snoopy and Pochacco as separate clusters rather than group them based on eye shape and background; even if it does make visual sense. These clusters also connect to Impett and Offert (2023), because while I am using these neural networks to analyze my chosen character’s parallels, I am also doing the reverse since I am looking at what these networks themselves “see” as they do not know who Miffy, Snoopy, and Pochacco are, they are only seeing the shapes, colors, and art styles. I find this intriguing as it portrays how a computer understands things we view as a norm to have some form of social knowledge on, it really highlights how nothing could compare to the complexity of a human brain and how we comprehend things, even from a very early age. 
+

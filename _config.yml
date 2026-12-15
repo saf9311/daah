@@ -64,23 +64,18 @@ author:
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
-      url: "https://"
+      url: "https://saf9311.github.io/Final-project/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/saf9311/daah"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+   
 
 footer:
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/saf9311/daah"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
-
+   
 defaults:
   # _posts
   - scope:
